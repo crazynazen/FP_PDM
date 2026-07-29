@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+chromadb
+google-generativeai
+PyPDF2
+python-multipart
+sqlalchemy

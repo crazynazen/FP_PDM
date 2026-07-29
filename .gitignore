@@ -1,0 +1,31 @@
+# Node & Frontend (React/Vite)
+node_modules/
+dist/
+dist-ssr/
+*.local
+.npm/
+
+# Python & Backend (FastAPI/LangGraph)
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+
+# Environment Variables (Sangat Penting)
+.env
+.env.*
+
+# Database (SQLite)
+*.sqlite
+*.sqlite3
+*.db
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# VS Code / IDE
+.vscode/
+.idea/
